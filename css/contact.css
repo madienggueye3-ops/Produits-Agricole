@@ -1,0 +1,520 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* =========================
+   VARIABLES
+========================= */
+
+:root{
+
+    --primary:#2E7D32;
+    --primary-dark:#1B5E20;
+    --secondary:#4CAF50;
+    --accent:#FFC107;
+
+    --dark:#111827;
+    --gray:#6B7280;
+    --light:#F8FAFC;
+    --white:#FFFFFF;
+
+    --shadow:
+    0 10px 30px rgba(0,0,0,.08);
+
+    --radius:15px;
+
+    --transition:.4s ease;
+}
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+    color:var(--dark);
+    line-height:1.7;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+
+    background:rgba(255,255,255,.95);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:var(--shadow);
+
+    z-index:1000;
+}
+
+.navbar{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 0;
+}
+
+.logo{
+
+    font-size:1.6rem;
+    font-weight:700;
+
+    color:var(--primary);
+}
+
+.nav-links{
+
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+
+    color:var(--dark);
+    font-weight:500;
+
+    transition:var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links .active{
+
+    color:var(--primary);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:140px 20px 80px;
+}
+
+.hero-content{
+
+    max-width:800px;
+}
+
+.badge{
+
+    display:inline-block;
+
+    background:rgba(255,255,255,.15);
+
+    color:white;
+
+    padding:10px 20px;
+
+    border-radius:50px;
+
+    margin-bottom:20px;
+
+    border:1px solid rgba(255,255,255,.25);
+}
+
+.hero-content h1{
+
+    color:white;
+
+    font-size:3.8rem;
+
+    margin-bottom:20px;
+}
+
+.hero-content p{
+
+    color:white;
+
+    font-size:1.1rem;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section{
+
+    padding:100px 0;
+}
+
+.section-title{
+
+    text-align:center;
+
+    color:var(--primary);
+
+    font-size:2.5rem;
+
+    margin-bottom:60px;
+}
+
+.contact-wrapper{
+
+    display:grid;
+
+    grid-template-columns:1fr 1.4fr;
+
+    gap:40px;
+}
+
+.contact-info{
+
+    background:var(--white);
+
+    padding:35px;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+}
+
+.contact-info h3{
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+}
+
+.contact-info p{
+
+    margin-bottom:20px;
+
+    color:var(--gray);
+}
+
+.contact-form{
+
+    background:var(--white);
+
+    padding:35px;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    font-family:inherit;
+    font-size:1rem;
+
+    transition:.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    outline:none;
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 4px rgba(46,125,50,.1);
+}
+
+.contact-form textarea{
+
+    resize:none;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn{
+
+    background:var(--accent);
+
+    color:var(--dark);
+
+    border:none;
+
+    padding:15px 30px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:var(--transition);
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+}
+
+/* =========================
+   CTA
+========================= */
+
+.cta{
+
+    background:
+    linear-gradient(
+    135deg,
+    var(--primary),
+    var(--secondary)
+    );
+
+    color:white;
+
+    text-align:center;
+
+    padding:80px 20px;
+}
+
+.cta h2{
+
+    font-size:2.5rem;
+
+    margin-bottom:15px;
+}
+
+.cta p{
+
+    font-size:1.1rem;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+
+    background:#0F172A;
+
+    color:white;
+
+    padding-top:70px;
+}
+
+.footer-container{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:40px;
+
+    padding-bottom:40px;
+}
+
+.footer-col h3{
+
+    color:var(--accent);
+
+    margin-bottom:20px;
+}
+
+.footer-col p{
+
+    color:#CBD5E1;
+}
+
+.footer-col ul li{
+
+    margin-bottom:12px;
+}
+
+.footer-col ul li a{
+
+    color:#CBD5E1;
+
+    transition:.3s;
+}
+
+.footer-col ul li a:hover{
+
+    color:var(--accent);
+}
+
+.footer-bottom{
+
+    text-align:center;
+
+    border-top:
+    1px solid rgba(255,255,255,.1);
+
+    padding:25px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    .contact-wrapper{
+
+        grid-template-columns:1fr;
+    }
+
+    .hero-content h1{
+
+        font-size:2.8rem;
+    }
+}
+
+@media(max-width:768px){
+
+    .navbar{
+
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+
+        flex-wrap:wrap;
+        justify-content:center;
+
+        gap:15px;
+    }
+
+    .section-title{
+
+        font-size:2rem;
+    }
+
+    .cta h2{
+
+        font-size:2rem;
+    }
+}
+
+@media(max-width:480px){
+
+    .hero-content h1{
+
+        font-size:2rem;
+    }
+
+    .logo{
+
+        font-size:1.3rem;
+    }
+}
+/* =========================
+   WHATSAPP BUTTON
+========================= */
+
+.whatsapp-contact{
+
+    margin-top:25px;
+
+    text-align:center;
+}
+
+.whatsapp-contact p{
+
+    margin-bottom:15px;
+
+    color:var(--gray);
+
+    font-weight:500;
+}
+
+.whatsapp-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+    justify-content:center;
+
+    gap:10px;
+
+    background:#25D366;
+
+    color:white;
+
+    padding:15px 30px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+    box-shadow:0 8px 20px rgba(37,211,102,.3);
+}
+
+.whatsapp-btn:hover{
+
+    transform:translateY(-4px);
+
+    background:#1EBE5D;
+
+    color:white;
+}
